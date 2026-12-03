@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-02T18:12:36+00:00",
+  "updatedAt": "2026-12-03T21:32:21+00:00",
   "sourceStatus": {
     "LH": {
       "ok": true,
       "count": 37,
       "rawCount": 37,
-      "checkedAt": "2026-12-02T18:12:36+00:00",
+      "checkedAt": "2026-12-03T21:32:21+00:00",
       "error": null
     },
     "SH": {
       "ok": true,
-      "count": 41,
-      "rawCount": 41,
-      "checkedAt": "2026-12-02T18:12:36+00:00",
+      "count": 33,
+      "rawCount": 33,
+      "checkedAt": "2026-12-03T21:32:21+00:00",
       "error": null
     },
     "GH": {
       "ok": true,
       "count": 32,
       "rawCount": 32,
-      "checkedAt": "2026-12-02T18:12:36+00:00",
+      "checkedAt": "2026-12-03T21:32:21+00:00",
       "error": null
     }
   },
@@ -47,7 +47,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -75,7 +75,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -101,7 +101,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -118,7 +118,7 @@
       "publishedAt": "2026-11-26",
       "applyStart": null,
       "applyEnd": "2026-12-04",
-      "status": "공고중",
+      "status": "접수중",
       "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021146&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "attachments": [],
       "documentStart": null,
@@ -129,7 +129,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-27T04:13:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -156,7 +156,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-27T04:13:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -182,7 +182,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -208,7 +208,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -234,7 +234,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -261,7 +261,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -289,7 +289,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -315,7 +315,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -330,7 +330,7 @@
       "publishedAt": "2026-11-19",
       "applyStart": null,
       "applyEnd": "2026-12-03",
-      "status": "공고중",
+      "status": "접수마감",
       "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021117&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "attachments": [],
       "documentStart": null,
@@ -341,7 +341,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -367,7 +367,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -393,7 +393,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -420,7 +420,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -449,7 +449,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -475,7 +475,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -502,7 +502,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -528,7 +528,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -543,7 +543,7 @@
       "publishedAt": "2026-11-19",
       "applyStart": null,
       "applyEnd": "2026-12-03",
-      "status": "접수중",
+      "status": "접수마감",
       "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021099&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "attachments": [],
       "documentStart": null,
@@ -554,7 +554,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -581,7 +581,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -611,7 +611,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -627,7 +627,7 @@
       "publishedAt": "2026-11-17",
       "applyStart": null,
       "applyEnd": "2026-12-03",
-      "status": "공고중",
+      "status": "접수마감",
       "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061209&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
       "attachments": [],
       "documentStart": null,
@@ -638,7 +638,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T05:03:43+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -665,7 +665,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -692,7 +692,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -720,7 +720,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -746,7 +746,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -773,7 +773,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -799,7 +799,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -827,7 +827,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -853,7 +853,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-09T01:43:37+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -882,7 +882,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-08T01:25:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -911,7 +911,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -939,7 +939,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -967,7 +967,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-05T02:26:53+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -993,7 +993,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1020,7 +1020,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-05T02:26:53+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1046,7 +1046,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1072,7 +1072,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1098,7 +1098,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1125,7 +1125,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-02T01:29:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1151,7 +1151,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-21T03:11:46+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1177,7 +1177,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-29T01:47:14+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1205,7 +1205,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-28T01:19:58+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1232,7 +1232,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-23T00:39:13+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1258,7 +1258,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-20T01:05:04+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1287,8 +1287,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-2352429c629f64",
@@ -1316,8 +1316,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-bf35582574f579",
@@ -1342,7 +1342,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-31T01:35:05+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1368,34 +1368,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
-    },
-    {
-      "id": "SH-c7d58fb2d3cdf0",
-      "agency": "SH",
-      "title": "행복주택 2026년 2차 행복주택 입주자 모집공고 ( . 공고) 모집마감 공공주택공급부 바로가기",
-      "noticeType": "행복주택",
-      "targetGroups": [],
-      "regions": [
-        "서울특별시"
-      ],
-      "publishedAt": "2026-08-28",
-      "applyStart": "2026-09-09",
-      "applyEnd": "2026-09-10",
-      "status": "마감",
-      "officialUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=309337",
-      "attachments": [],
-      "documentStart": null,
-      "documentEnd": null,
-      "winnerAt": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "scheduleSource": null,
-      "scheduleConfidence": null,
-      "firstCollectedAt": "2026-12-02T17:26:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
     },
     {
       "id": "SH-663f4882f047c7",
@@ -1420,8 +1394,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-f023fa0d52bf69",
@@ -1446,7 +1420,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1472,7 +1446,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-24T00:40:44+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1500,8 +1474,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-95ee8d841ead57",
@@ -1528,8 +1502,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-331534a3a20d02",
@@ -1556,34 +1530,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
-    },
-    {
-      "id": "SH-ef6d3f3927e3bd",
-      "agency": "SH",
-      "title": "행복주택 2026년 1차 서울주택도시개발공사 행복주택 입주자 모집공고 ( . 공고) 모집마감 공공주택공급부 바로가기",
-      "noticeType": "행복주택",
-      "targetGroups": [],
-      "regions": [
-        "서울특별시"
-      ],
-      "publishedAt": "2026-05-28",
-      "applyStart": "2026-06-15",
-      "applyEnd": "2026-06-16",
-      "status": "마감",
-      "officialUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304864",
-      "attachments": [],
-      "documentStart": null,
-      "documentEnd": null,
-      "winnerAt": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "scheduleSource": null,
-      "scheduleConfidence": null,
-      "firstCollectedAt": "2026-12-02T17:26:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-4bf23270857c94",
@@ -1610,8 +1558,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-38a04a4b4d7f8d",
@@ -1636,7 +1584,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1662,7 +1610,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1688,7 +1636,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1714,34 +1662,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
-    },
-    {
-      "id": "SH-3f4887a3085677",
-      "agency": "SH",
-      "title": "행복주택 [정정]2025년 3차 행복주택 입주자 모집공고( .공고) 모집마감 공공주택공급부 바로가기",
-      "noticeType": "행복주택",
-      "targetGroups": [],
-      "regions": [
-        "서울특별시"
-      ],
-      "publishedAt": "2025-12-31",
-      "applyStart": "2026-01-16",
-      "applyEnd": "2026-01-19",
-      "status": "마감",
-      "officialUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=298109",
-      "attachments": [],
-      "documentStart": null,
-      "documentEnd": null,
-      "winnerAt": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "scheduleSource": null,
-      "scheduleConfidence": null,
-      "firstCollectedAt": "2026-12-02T17:26:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
     },
     {
       "id": "SH-4f275a432903e1",
@@ -1766,8 +1688,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-7b6190043223b1",
@@ -1792,8 +1714,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-02T18:12:36+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
+      "isNew": false
     },
     {
       "id": "SH-8ae0451a062f66",
@@ -1818,7 +1740,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1844,7 +1766,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1870,7 +1792,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1896,7 +1818,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1922,7 +1844,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -1948,138 +1870,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
-    },
-    {
-      "id": "SH-6f312915384742",
-      "agency": "SH",
-      "title": "행복주택 2025년 2차 행복주택 입주자 모집공고( . 공고) 모집마감 공공주택공급부 바로가기",
-      "noticeType": "행복주택",
-      "targetGroups": [],
-      "regions": [
-        "서울특별시"
-      ],
-      "publishedAt": "2025-06-27",
-      "applyStart": "2025-07-11",
-      "applyEnd": "2025-07-15",
-      "status": "마감",
-      "officialUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=290172",
-      "attachments": [],
-      "documentStart": null,
-      "documentEnd": null,
-      "winnerAt": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "scheduleSource": null,
-      "scheduleConfidence": null,
-      "firstCollectedAt": "2026-12-02T17:26:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
-    },
-    {
-      "id": "SH-0b6b07480e3137",
-      "agency": "SH",
-      "title": "행복주택 [정정] 2025년 1차 행복주택 입주자 모집공고 ( . 공고) 모집마감 공공주택공급부 바로가기",
-      "noticeType": "행복주택",
-      "targetGroups": [],
-      "regions": [
-        "서울특별시"
-      ],
-      "publishedAt": "2025-04-25",
-      "applyStart": "2025-05-07",
-      "applyEnd": "2025-05-09",
-      "status": "마감",
-      "officialUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=287466",
-      "attachments": [],
-      "documentStart": null,
-      "documentEnd": null,
-      "winnerAt": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "scheduleSource": null,
-      "scheduleConfidence": null,
-      "firstCollectedAt": "2026-12-02T17:26:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
-    },
-    {
-      "id": "SH-6b222bbf24b8b9",
-      "agency": "SH",
-      "title": "행복주택 2025년 1차 행복주택 입주자 모집( .공고) 최종 청약 경쟁률 게시 모집마감 공공주택공급부 바로가기",
-      "noticeType": "행복주택",
-      "targetGroups": [],
-      "regions": [
-        "서울특별시"
-      ],
-      "publishedAt": "2025-04-25",
-      "applyStart": "2025-04-25",
-      "applyEnd": "2025-04-25",
-      "status": "마감",
-      "officialUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=288199",
-      "attachments": [],
-      "documentStart": null,
-      "documentEnd": null,
-      "winnerAt": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "scheduleSource": null,
-      "scheduleConfidence": null,
-      "firstCollectedAt": "2026-12-02T17:26:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
-    },
-    {
-      "id": "SH-5753a1ff55f8ac",
-      "agency": "SH",
-      "title": "행복주택 2025년 창동 아우르네빌리지 입주자 모집공고(일자리연계형 지원주택, . 공고) : 신청기간 연장 - 모집마감 공공주택공급부 바로가기",
-      "noticeType": "행복주택",
-      "targetGroups": [],
-      "regions": [
-        "서울특별시"
-      ],
-      "publishedAt": "2025-02-21",
-      "applyStart": "2025-02-21",
-      "applyEnd": "2025-02-21",
-      "status": "마감",
-      "officialUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=285742",
-      "attachments": [],
-      "documentStart": null,
-      "documentEnd": null,
-      "winnerAt": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "scheduleSource": null,
-      "scheduleConfidence": null,
-      "firstCollectedAt": "2026-12-02T17:26:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
-    },
-    {
-      "id": "SH-be5c50f1da0d43",
-      "agency": "SH",
-      "title": "행복주택 2024년 2차 행복주택 입주자 모집공고 ( . 공고) 모집마감 공공주택공급부 바로가기",
-      "noticeType": "행복주택",
-      "targetGroups": [],
-      "regions": [
-        "서울특별시"
-      ],
-      "publishedAt": "2024-12-27",
-      "applyStart": "2025-01-08",
-      "applyEnd": "2025-01-10",
-      "status": "마감",
-      "officialUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282652",
-      "attachments": [],
-      "documentStart": null,
-      "documentEnd": null,
-      "winnerAt": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "scheduleSource": null,
-      "scheduleConfidence": null,
-      "firstCollectedAt": "2026-12-02T17:26:56+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
-      "isNew": true
     },
     {
       "id": "SH-84af5c954dab95",
@@ -2104,7 +1896,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2131,7 +1923,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2157,7 +1949,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2183,7 +1975,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2210,7 +2002,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2237,7 +2029,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2264,7 +2056,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2291,7 +2083,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2318,7 +2110,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2345,7 +2137,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-10T04:05:50+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2372,7 +2164,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2400,7 +2192,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-28T03:53:34+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2426,7 +2218,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2452,7 +2244,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-28T03:53:34+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2478,7 +2270,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2504,7 +2296,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-14T02:25:19+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2534,7 +2326,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2561,7 +2353,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2588,7 +2380,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2615,7 +2407,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2642,7 +2434,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2669,7 +2461,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2695,7 +2487,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2721,7 +2513,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2749,7 +2541,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2775,7 +2567,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2801,7 +2593,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2827,7 +2619,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2854,7 +2646,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2881,7 +2673,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2908,7 +2700,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-07T01:54:47+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2935,7 +2727,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     },
     {
@@ -2961,7 +2753,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-02T18:12:36+00:00",
+      "lastCheckedAt": "2026-12-03T21:32:21+00:00",
       "isNew": false
     }
   ]
