@@ -1,29 +1,113 @@
 {
-  "updatedAt": "2026-12-09T07:40:02+00:00",
+  "updatedAt": "2026-12-10T10:22:12+00:00",
   "sourceStatus": {
     "LH": {
       "ok": true,
-      "count": 40,
-      "rawCount": 40,
-      "checkedAt": "2026-12-09T07:40:02+00:00",
+      "count": 42,
+      "rawCount": 42,
+      "checkedAt": "2026-12-10T10:22:12+00:00",
       "error": null
     },
     "SH": {
       "ok": true,
       "count": 46,
       "rawCount": 46,
-      "checkedAt": "2026-12-09T07:40:02+00:00",
+      "checkedAt": "2026-12-10T10:22:12+00:00",
       "error": null
     },
     "GH": {
       "ok": true,
-      "count": 32,
-      "rawCount": 32,
-      "checkedAt": "2026-12-09T07:40:02+00:00",
+      "count": 93,
+      "rawCount": 93,
+      "checkedAt": "2026-12-10T10:22:12+00:00",
       "error": null
     }
   },
   "notices": [
+    {
+      "id": "LH-41f41a8f43e58c",
+      "agency": "LH",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "부천시",
+        "부천"
+      ],
+      "publishedAt": "2026-12-10",
+      "applyStart": null,
+      "applyEnd": "2026-12-23",
+      "status": "공고중",
+      "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": null,
+      "scheduleConfidence": null,
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "LH-8170c140f93e1b",
+      "agency": "LH",
+      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "하남시",
+        "하남"
+      ],
+      "publishedAt": "2026-12-10",
+      "applyStart": null,
+      "applyEnd": "2026-12-23",
+      "status": "공고중",
+      "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": null,
+      "scheduleConfidence": null,
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-d9af68bf827a05",
+      "agency": "GH",
+      "title": "김포한강 호수마을이편한세상3단지 잔여세대 일반매각 공고",
+      "noticeType": "공공임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "김포시",
+        "김포"
+      ],
+      "publishedAt": "2026-12-07",
+      "applyStart": null,
+      "applyEnd": "2026-12-15",
+      "status": "공고중",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
     {
       "id": "LH-b55955f246f0b8",
       "agency": "LH",
@@ -47,7 +131,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -64,7 +148,7 @@
       "publishedAt": "2026-12-07",
       "applyStart": null,
       "applyEnd": "2026-12-23",
-      "status": "공고중",
+      "status": "정정공고중",
       "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "attachments": [],
       "documentStart": null,
@@ -75,7 +159,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -102,8 +186,37 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-04T11:02:45+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-501be49631ce4c",
+      "agency": "GH",
+      "title": "(남양주)남광신우부영7(59형) 장기전세주택 입주자 및 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "남양주시",
+        "남양주",
+        "양주시"
+      ],
+      "publishedAt": "2026-12-04",
+      "applyStart": null,
+      "applyEnd": "2026-12-17",
+      "status": "공고중",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "LH-1a18ac66eb7f18",
@@ -128,7 +241,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -156,7 +269,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -182,8 +295,36 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-339b94ceceb2a2",
+      "agency": "GH",
+      "title": "26년 2차 청년 매입임대주택 예비입주자 모집공고",
+      "noticeType": "매입임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-11-27",
+      "applyStart": null,
+      "applyEnd": "2026-12-11",
+      "status": "접수중",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "LH-b6cc1949842704",
@@ -210,7 +351,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-27T04:13:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -237,7 +378,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-27T04:13:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -263,7 +404,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -278,7 +419,7 @@
       "publishedAt": "2026-11-25",
       "applyStart": null,
       "applyEnd": "2026-12-09",
-      "status": "공고중",
+      "status": "접수마감",
       "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
       "attachments": [],
       "documentStart": null,
@@ -289,7 +430,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -304,7 +445,7 @@
       "publishedAt": "2026-11-25",
       "applyStart": null,
       "applyEnd": "2026-12-09",
-      "status": "공고중",
+      "status": "접수마감",
       "officialUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
       "attachments": [],
       "documentStart": null,
@@ -315,8 +456,36 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-b3c6181fb51eea",
+      "agency": "GH",
+      "title": "안양냉천 경기행복주택 입주자 모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "안양시",
+        "안양"
+      ],
+      "publishedAt": "2026-11-25",
+      "applyStart": null,
+      "applyEnd": "2026-12-09",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "LH-9904eb9dd1bd71",
@@ -342,7 +511,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -370,7 +539,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -396,7 +565,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -422,7 +591,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -448,7 +617,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -474,7 +643,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -500,7 +669,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -527,7 +696,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -553,7 +722,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -579,7 +748,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -606,7 +775,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -633,7 +802,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T05:03:43+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -660,7 +829,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -687,7 +856,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -715,7 +884,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -741,8 +910,63 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-7c555857a8d8db",
+      "agency": "GH",
+      "title": "다산메트로3단지 국민임대주택 예비입주자 모집공고",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "남양주시",
+        "남양주",
+        "양주시"
+      ],
+      "publishedAt": "2026-11-13",
+      "applyStart": null,
+      "applyEnd": "2026-11-23",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-17a8bbc40fdae8",
+      "agency": "GH",
+      "title": "'26년 경기도형 창업특화주택 입주자 추가 모집 공고(운영기관 : 나눔과미래)",
+      "noticeType": "매입임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-11-13",
+      "applyStart": null,
+      "applyEnd": null,
+      "status": "일정 확인 필요",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "확인필요",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "LH-04e1be202b71a5",
@@ -767,7 +991,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -795,8 +1019,36 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-efec2c9fb9eab7",
+      "agency": "GH",
+      "title": "안성공도 참아름 2단지 국민임대주택 예비입주자 모집공고",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "안성시",
+        "안성"
+      ],
+      "publishedAt": "2026-11-09",
+      "applyStart": null,
+      "applyEnd": "2026-11-24",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "LH-cd0e7231af961d",
@@ -821,7 +1073,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-09T01:43:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -850,8 +1102,36 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-08T01:25:56+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-b1df568058a5f6",
+      "agency": "GH",
+      "title": "(의정부)탑석센트럴자이(49형) 장기전세주택 입주자 및 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "의정부시",
+        "의정부"
+      ],
+      "publishedAt": "2026-11-06",
+      "applyStart": null,
+      "applyEnd": "2026-11-16",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "LH-ce18de57bb7ce7",
@@ -879,7 +1159,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -907,7 +1187,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -935,7 +1215,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-05T02:26:53+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -961,7 +1241,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -988,7 +1268,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-05T02:26:53+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1014,7 +1294,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1040,7 +1320,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1066,7 +1346,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1093,7 +1373,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-02T01:29:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1119,7 +1399,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-21T03:11:46+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1145,7 +1425,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-29T01:47:14+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1173,7 +1453,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-28T01:19:58+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1200,7 +1480,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-23T00:39:13+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1226,8 +1506,62 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-20T01:05:04+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-2ac1ee11d1b1f7",
+      "agency": "GH",
+      "title": "'26년 하반기 경기행복주택 예비입주자 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "성남시",
+        "성남"
+      ],
+      "publishedAt": "2026-10-16",
+      "applyStart": null,
+      "applyEnd": "2026-10-28",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-7baa92bd8c3632",
+      "agency": "GH",
+      "title": "'26년 경기도형 창업특화주택 입주자 모집 공고(운영기관 : 나눔과미래)",
+      "noticeType": "매입임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-10-06",
+      "applyStart": null,
+      "applyEnd": null,
+      "status": "일정 확인 필요",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "확인필요",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-d44dc13369116f",
@@ -1255,7 +1589,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1284,7 +1618,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-04T11:31:46+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1310,7 +1644,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-08T07:41:00+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1336,7 +1670,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1362,7 +1696,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-05T03:38:17+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1388,7 +1722,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-31T01:35:05+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1414,7 +1748,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1440,8 +1774,36 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-969268667dea99",
+      "agency": "GH",
+      "title": "연천BIX 경기행복주택 기업체 기숙사 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "연천군",
+        "연천"
+      ],
+      "publishedAt": "2026-08-24",
+      "applyStart": null,
+      "applyEnd": null,
+      "status": "일정 확인 필요",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "확인필요",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-663f4882f047c7",
@@ -1466,7 +1828,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1492,8 +1854,34 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-7d6f5a23aec837",
+      "agency": "GH",
+      "title": "[[추가모집] 26년 GH 특화형 매입임대주택 입주자 추가 모집 공고(운영기관 : 한지붕협동조합)](https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a)",
+      "noticeType": "매입임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-08-21",
+      "applyStart": null,
+      "applyEnd": null,
+      "status": "일정 확인 필요",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "확인필요",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-963b3e02f657c8",
@@ -1518,8 +1906,92 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-24T00:40:44+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-c0da3295dc4941",
+      "agency": "GH",
+      "title": "경기리츠1호 다산진건데시앙 장기전세주택 예비입주자 모집공고",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "남양주시",
+        "남양주",
+        "양주시"
+      ],
+      "publishedAt": "2026-08-13",
+      "applyStart": null,
+      "applyEnd": "2026-08-24",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-ae38b82f044470",
+      "agency": "GH",
+      "title": "다산센트럴파크6단지 국민임대주택 예비입주자 모집공고",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "남양주시",
+        "남양주",
+        "양주시"
+      ],
+      "publishedAt": "2026-07-10",
+      "applyStart": null,
+      "applyEnd": "2026-07-20",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-e1fc847e048612",
+      "agency": "GH",
+      "title": "[[추가모집] 26년 GH 특화형 매입임대주택 입주자 추가 모집 공고(운영기관 : 한지붕협동조합)](https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a)",
+      "noticeType": "매입임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-07-07",
+      "applyStart": null,
+      "applyEnd": null,
+      "status": "일정 확인 필요",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "확인필요",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-73cb66794f414f",
@@ -1546,8 +2018,63 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-8ceff0aba07680",
+      "agency": "GH",
+      "title": "다산 포레스트 2단지 국민임대주택 예비입주자 모집공고",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "남양주시",
+        "남양주",
+        "양주시"
+      ],
+      "publishedAt": "2026-06-19",
+      "applyStart": null,
+      "applyEnd": "2026-07-02",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-98dafb74799ea4",
+      "agency": "GH",
+      "title": "26년 매입임대주택 입주자 모집공고(자격완화)",
+      "noticeType": "매입임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-06-15",
+      "applyStart": null,
+      "applyEnd": "2026-07-06",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-95ee8d841ead57",
@@ -1574,7 +2101,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1602,7 +2129,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1628,8 +2155,37 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-ca13606c2024b8",
+      "agency": "GH",
+      "title": "(최초) 다산지금A3 통합공공임대주택 입주자 모집 공고",
+      "noticeType": "통합공공임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "남양주시",
+        "남양주",
+        "양주시"
+      ],
+      "publishedAt": "2026-05-28",
+      "applyStart": null,
+      "applyEnd": "2026-06-19",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-4bf23270857c94",
@@ -1656,8 +2212,34 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-9d4451f586a2fb",
+      "agency": "GH",
+      "title": "26년 GH 특화형 매입임대주택 입주자 모집 공고(운영기관 : 한지붕협동조합)",
+      "noticeType": "매입임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-05-15",
+      "applyStart": null,
+      "applyEnd": null,
+      "status": "일정 확인 필요",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "확인필요",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-dc3f347cb66ebd",
@@ -1682,7 +2264,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1708,8 +2290,38 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-0295afef646429",
+      "agency": "GH",
+      "title": "(추가) 광주역세권 청년혁신타운 통합공공임대주택 입주자 추가모집 공고",
+      "noticeType": "통합공공임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도",
+        "광주시",
+        "광주"
+      ],
+      "publishedAt": "2026-05-08",
+      "applyStart": null,
+      "applyEnd": "2026-05-22",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-f5dae030df5e3e",
@@ -1734,7 +2346,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1760,7 +2372,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1786,8 +2398,258 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-8c63b2d9d7198b",
+      "agency": "GH",
+      "title": "안양 평촌한신더휴아파트 입주자 및 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "안양시",
+        "안양"
+      ],
+      "publishedAt": "2026-04-24",
+      "applyStart": null,
+      "applyEnd": "2026-05-12",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-40d4f1ea0f9156",
+      "agency": "GH",
+      "title": "[[정정공고] '26년 상반기 경기행복주택 예비입주자 추가모집 공고](https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a)",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "성남시",
+        "성남"
+      ],
+      "publishedAt": "2026-04-23",
+      "applyStart": null,
+      "applyEnd": "2026-05-08",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-69b49cfc5ceb54",
+      "agency": "GH",
+      "title": "26년 1차 청년 매입임대주택 예비입주자 모집공고",
+      "noticeType": "매입임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-04-17",
+      "applyStart": null,
+      "applyEnd": "2026-04-30",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-716e5a88090f51",
+      "agency": "GH",
+      "title": "(의정부)탑석센트럴자이(49형) 장기전세주택 입주자 및 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "의정부시",
+        "의정부"
+      ],
+      "publishedAt": "2026-04-17",
+      "applyStart": null,
+      "applyEnd": "2026-04-30",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-7c2defb03c34b6",
+      "agency": "GH",
+      "title": "부천아이파크(59형) 장기전세주택 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "부천시",
+        "부천"
+      ],
+      "publishedAt": "2026-04-03",
+      "applyStart": null,
+      "applyEnd": "2026-04-13",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-19ef962bd31c81",
+      "agency": "GH",
+      "title": "김포한강 호수마을이편한세상3단지 분양전환 후 잔여세대 일반매각 공고",
+      "noticeType": "공공임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "김포시",
+        "김포"
+      ],
+      "publishedAt": "2026-03-27",
+      "applyStart": null,
+      "applyEnd": "2026-04-07",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-05eab1e0d1ce1c",
+      "agency": "GH",
+      "title": "(예비) 안성청사복합 통합공공임대주택 예비입주자 모집공고",
+      "noticeType": "통합공공임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "안성시",
+        "안성"
+      ],
+      "publishedAt": "2026-03-13",
+      "applyStart": null,
+      "applyEnd": "2026-03-26",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-b31493948a0e3e",
+      "agency": "GH",
+      "title": "의정부역푸르지오더센트럴(39/49형) 입주자 및 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "의정부시",
+        "의정부"
+      ],
+      "publishedAt": "2026-02-06",
+      "applyStart": null,
+      "applyEnd": "2026-02-20",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-c3d866f093f249",
+      "agency": "GH",
+      "title": "e편한세상초지역센트럴포레(49형) 장기전세주택 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2026-02-06",
+      "applyStart": null,
+      "applyEnd": "2026-02-19",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-a1f4b3a5c85aca",
@@ -1812,7 +2674,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1838,8 +2700,36 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-743ee034c80dd8",
+      "agency": "GH",
+      "title": "[[정정공고] 광주송정복합 통합공공임대주택 예비입주자 모집공고](https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a)",
+      "noticeType": "통합공공임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "광주시",
+        "광주"
+      ],
+      "publishedAt": "2026-01-29",
+      "applyStart": null,
+      "applyEnd": "2026-02-13",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-3f4887a3085677",
@@ -1864,7 +2754,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1890,7 +2780,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1916,8 +2806,38 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-3e9f6a53e30b8e",
+      "agency": "GH",
+      "title": "(추가) 광주역세권 청년혁신타운 통합공공임대주택(일자리연계형 지원주택) 입주자 추가모집 공고",
+      "noticeType": "통합공공임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도",
+        "광주시",
+        "광주"
+      ],
+      "publishedAt": "2025-12-23",
+      "applyStart": null,
+      "applyEnd": "2026-01-09",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-dcfabd4ccbaade",
@@ -1942,7 +2862,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -1968,8 +2888,36 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-d7111fb944ab2e",
+      "agency": "GH",
+      "title": "[[정정공고] 25년 2차 청년매입임대주택 예비입주자 모집공고](https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a)",
+      "noticeType": "매입임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2025-11-28",
+      "applyStart": null,
+      "applyEnd": "2025-12-17",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-c36ecd41a80b64",
@@ -1994,7 +2942,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2020,8 +2968,92 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-c8b7c67794330f",
+      "agency": "GH",
+      "title": "평택고덕 경기행복주택 예비입주자 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "평택시",
+        "평택"
+      ],
+      "publishedAt": "2025-11-20",
+      "applyStart": null,
+      "applyEnd": "2025-12-04",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-cd77c9a1f610ee",
+      "agency": "GH",
+      "title": "안성공도 참아름 5단지 국민임대주택 예비입주자 모집공고",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "안성시",
+        "안성"
+      ],
+      "publishedAt": "2025-11-17",
+      "applyStart": null,
+      "applyEnd": "2025-12-04",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-3a6b49267c1dd6",
+      "agency": "GH",
+      "title": "안성공도 참아름 2단지 국민임대주택 예비입주자 모집공고",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "안성시",
+        "안성"
+      ],
+      "publishedAt": "2025-11-17",
+      "applyStart": null,
+      "applyEnd": "2025-12-04",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-7ca6af9dd2b74c",
@@ -2046,8 +3078,92 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-fedf434b3c3600",
+      "agency": "GH",
+      "title": "(예비) 평택이충 통합공공임대주택 예비입주자 모집공고",
+      "noticeType": "통합공공임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "평택시",
+        "평택"
+      ],
+      "publishedAt": "2025-10-24",
+      "applyStart": null,
+      "applyEnd": "2025-11-07",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-b93dacac05896a",
+      "agency": "GH",
+      "title": "하남풍산 참아름 국민임대주택 예비입주자 모집공고(59형)",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "하남시",
+        "하남"
+      ],
+      "publishedAt": "2025-09-26",
+      "applyStart": null,
+      "applyEnd": "2025-10-24",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-c4b710aa08e25f",
+      "agency": "GH",
+      "title": "하남풍산 참아름 국민임대주택 예비입주자 모집공고(49형)",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "하남시",
+        "하남"
+      ],
+      "publishedAt": "2025-09-26",
+      "applyStart": null,
+      "applyEnd": "2025-10-24",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=3#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-05047c6c4e5724",
@@ -2072,8 +3188,149 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-6311e4d7570acf",
+      "agency": "GH",
+      "title": "[[정정공고] '25년 하반기 경기행복주택 예비입주자 추가모집 공고(평택고덕, 용인죽전 외)](https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a)",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "성남시",
+        "성남",
+        "용인"
+      ],
+      "publishedAt": "2025-09-25",
+      "applyStart": null,
+      "applyEnd": "2025-10-17",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-b418c2a4614123",
+      "agency": "GH",
+      "title": "동탄2 A93블록 장기전세주택(동탄호수공원 자연&자이) 추가입주자 및 예비입주자 모집공고",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "화성시",
+        "화성"
+      ],
+      "publishedAt": "2025-08-29",
+      "applyStart": null,
+      "applyEnd": "2025-09-11",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-9ebd44f04ac3f6",
+      "agency": "GH",
+      "title": "연천BIX 경기행복주택 입주자격완화 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "연천군",
+        "연천"
+      ],
+      "publishedAt": "2025-08-28",
+      "applyStart": null,
+      "applyEnd": "2025-09-17",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-d23c992637e0a7",
+      "agency": "GH",
+      "title": "연천BIX 경기행복주택 예비입주자 입주자격완화 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "연천군",
+        "연천"
+      ],
+      "publishedAt": "2025-08-28",
+      "applyStart": null,
+      "applyEnd": "2025-09-17",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-0e06a7fa7e5096",
+      "agency": "GH",
+      "title": "(의정부)탑석센트럴자이(49형) 장기전세주택 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "의정부시",
+        "의정부"
+      ],
+      "publishedAt": "2025-08-28",
+      "applyStart": null,
+      "applyEnd": "2025-09-10",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-0c1519ff27bf9d",
@@ -2098,7 +3355,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2124,7 +3381,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2150,8 +3407,66 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-4b96234a829a66",
+      "agency": "GH",
+      "title": "(최초) 광주역세권 청년혁신타운 통합공공임대주택(일자리연계형 지원주택) 입주자 모집 공고",
+      "noticeType": "통합공공임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도",
+        "광주시",
+        "광주"
+      ],
+      "publishedAt": "2025-07-31",
+      "applyStart": null,
+      "applyEnd": "2025-08-22",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-935792a8e667ca",
+      "agency": "GH",
+      "title": "용인영덕 경기행복주택 입주자 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "용인시",
+        "용인"
+      ],
+      "publishedAt": "2025-07-10",
+      "applyStart": null,
+      "applyEnd": "2025-07-24",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-6f312915384742",
@@ -2176,8 +3491,228 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-f7838178733e96",
+      "agency": "GH",
+      "title": "반월역 두산위브더센트럴 장기전세 입주자 모집공고",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2025-06-20",
+      "applyStart": null,
+      "applyEnd": "2025-07-01",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-6dc5a0e4ec687e",
+      "agency": "GH",
+      "title": "연천BIX 경기행복주택 입주자격완화 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "연천군",
+        "연천"
+      ],
+      "publishedAt": "2025-06-19",
+      "applyStart": null,
+      "applyEnd": "2025-07-04",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-d64e7d29aa3122",
+      "agency": "GH",
+      "title": "경기행복주택 자립준비청년 예비입주자 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도",
+        "평택시",
+        "평택"
+      ],
+      "publishedAt": "2025-06-19",
+      "applyStart": null,
+      "applyEnd": "2025-07-04",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-0b82f20085c99f",
+      "agency": "GH",
+      "title": "[[정정공고] 이천 하이시티 경기행복주택 예비입주자 추가모집 공고](https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=4#a)",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "이천시",
+        "이천"
+      ],
+      "publishedAt": "2025-06-19",
+      "applyStart": null,
+      "applyEnd": "2025-07-04",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-89321fed4ab22b",
+      "agency": "GH",
+      "title": "의정부역푸르지오더센트럴(39,49,59형) 장기전세주택 입주자 및 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "의정부시",
+        "의정부"
+      ],
+      "publishedAt": "2025-05-29",
+      "applyStart": null,
+      "applyEnd": "2025-06-12",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-a8e6187206314c",
+      "agency": "GH",
+      "title": "구리역한양수자인리버시티(59형) 장기전세주택 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "구리시",
+        "구리"
+      ],
+      "publishedAt": "2025-05-29",
+      "applyStart": null,
+      "applyEnd": "2025-06-09",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-a029d5e21b0c5f",
+      "agency": "GH",
+      "title": "e편한세상초지역센트럴포레(59형) 장기전세주택 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2025-05-29",
+      "applyStart": null,
+      "applyEnd": "2025-06-09",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-db01f25b46621c",
+      "agency": "GH",
+      "title": "(안산)롯데캐슬골드파크(49형) 장기전세주택 예비입주자 모집",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2025-05-29",
+      "applyStart": null,
+      "applyEnd": "2025-06-09",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-0b6b07480e3137",
@@ -2202,7 +3737,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2228,8 +3763,205 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-9fb6965f23c551",
+      "agency": "GH",
+      "title": "'25년 상반기 경기행복주택 예비입주자 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "성남시",
+        "성남"
+      ],
+      "publishedAt": "2025-04-24",
+      "applyStart": null,
+      "applyEnd": "2025-05-14",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-edd50f7775e8f6",
+      "agency": "GH",
+      "title": "[[정정공고]경기리츠1호(다산지금 데시앙) 장기전세주택 입주자 및 예비입주자 모집공고](https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a)",
+      "noticeType": "장기전세",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "남양주시",
+        "남양주",
+        "양주시"
+      ],
+      "publishedAt": "2025-04-17",
+      "applyStart": null,
+      "applyEnd": "2025-04-30",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-f70f0bf7022a97",
+      "agency": "GH",
+      "title": "연천BIX 경기행복주택 입주자 추가모집 공고",
+      "noticeType": "행복주택",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "연천군",
+        "연천"
+      ],
+      "publishedAt": "2025-04-10",
+      "applyStart": null,
+      "applyEnd": "2025-04-23",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-77941cb945645a",
+      "agency": "GH",
+      "title": "[[정정공고]안성공도 참아름 5단지 국민임대주택 예비입주자 모집공고](https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a)",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "안성시",
+        "안성"
+      ],
+      "publishedAt": "2025-04-04",
+      "applyStart": null,
+      "applyEnd": "2025-04-23",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-301e46d0ea2eaa",
+      "agency": "GH",
+      "title": "[[정정공고]안성공도 참아름 2단지 국민임대주택 예비입주자 모집공고](https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=5#a)",
+      "noticeType": "국민임대",
+      "targetGroups": [],
+      "regions": [
+        "경기도",
+        "안성시",
+        "안성"
+      ],
+      "publishedAt": "2025-04-04",
+      "applyStart": null,
+      "applyEnd": "2025-04-23",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-532bc91c8f6212",
+      "agency": "GH",
+      "title": "25년 자립준비청년(보호종료아동) 매입임대 상시 예비입주자 모집공고",
+      "noticeType": "매입임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2025-03-28",
+      "applyStart": null,
+      "applyEnd": "2025-12-31",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
+    },
+    {
+      "id": "GH-b1fbc9430eed19",
+      "agency": "GH",
+      "title": "25년 1차 청년매입임대주택 예비입주자 모집공고",
+      "noticeType": "매입임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2025-03-28",
+      "applyStart": null,
+      "applyEnd": "2025-04-09",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=1#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "SH-5753a1ff55f8ac",
@@ -2254,7 +3986,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2280,7 +4012,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2306,8 +4038,36 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
+    },
+    {
+      "id": "GH-9dede5c6e565fc",
+      "agency": "GH",
+      "title": "청년 매입임대주택 (예비)입주자모집(2023년 3차)",
+      "noticeType": "매입임대",
+      "targetGroups": [
+        "청년"
+      ],
+      "regions": [
+        "경기도"
+      ],
+      "publishedAt": "2023-09-22",
+      "applyStart": null,
+      "applyEnd": "2023-11-02",
+      "status": "마감",
+      "officialUrl": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do?pageIndex=2#a",
+      "attachments": [],
+      "documentStart": null,
+      "documentEnd": null,
+      "winnerAt": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "scheduleSource": "GH 청약센터 목록(보조 경로)",
+      "scheduleConfidence": "높음",
+      "firstCollectedAt": "2026-12-10T10:22:12+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
+      "isNew": true
     },
     {
       "id": "GH-5dd476f2143a09",
@@ -2333,7 +4093,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2359,7 +4119,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2385,7 +4145,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2412,7 +4172,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2439,7 +4199,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2466,7 +4226,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2493,7 +4253,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2520,7 +4280,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2547,7 +4307,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-10T04:05:50+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2574,7 +4334,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2602,7 +4362,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-28T03:53:34+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2628,7 +4388,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2654,7 +4414,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-28T03:53:34+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2680,7 +4440,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2706,7 +4466,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-14T02:25:19+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2736,7 +4496,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2763,7 +4523,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2790,7 +4550,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2817,7 +4577,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2844,7 +4604,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2871,7 +4631,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2897,7 +4657,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2925,7 +4685,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2951,7 +4711,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -2977,7 +4737,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -3003,7 +4763,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -3030,7 +4790,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -3057,7 +4817,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -3084,7 +4844,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-07T01:54:47+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -3111,7 +4871,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -3139,7 +4899,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-12-04T11:02:45+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     },
     {
@@ -3165,7 +4925,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-09T07:40:02+00:00",
+      "lastCheckedAt": "2026-12-10T10:22:12+00:00",
       "isNew": false
     }
   ]
