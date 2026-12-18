@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-18T01:29:16+00:00",
+  "updatedAt": "2026-12-18T02:17:46+00:00",
   "sourceStatus": {
     "LH": {
       "ok": true,
       "count": 43,
       "rawCount": 43,
-      "checkedAt": "2026-12-18T01:29:16+00:00",
+      "checkedAt": "2026-12-18T02:17:46+00:00",
       "error": null
     },
     "SH": {
       "ok": true,
       "count": 46,
       "rawCount": 46,
-      "checkedAt": "2026-12-18T01:29:16+00:00",
+      "checkedAt": "2026-12-18T02:17:46+00:00",
       "error": null
     },
     "GH": {
       "ok": true,
       "count": 33,
       "rawCount": 33,
-      "checkedAt": "2026-12-18T01:29:16+00:00",
+      "checkedAt": "2026-12-18T02:17:46+00:00",
       "error": null
     }
   },
@@ -49,7 +49,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-16T09:49:58+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -78,7 +78,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-15T16:01:12+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -105,7 +105,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-11T11:33:35+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -133,7 +133,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-10T10:22:12+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -159,7 +159,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -187,7 +187,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -214,7 +214,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-04T11:02:45+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -240,7 +240,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -268,7 +268,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -294,7 +294,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -322,7 +322,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-27T04:13:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -349,7 +349,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-27T04:13:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -375,7 +375,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -401,7 +401,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -427,7 +427,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -454,7 +454,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -482,7 +482,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -508,7 +508,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -534,7 +534,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -560,7 +560,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -586,7 +586,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -612,7 +612,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -639,7 +639,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -665,7 +665,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -691,7 +691,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -718,7 +718,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -745,7 +745,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T05:03:43+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -772,7 +772,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -799,7 +799,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -827,7 +827,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -853,7 +853,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -879,7 +879,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -907,7 +907,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -933,7 +933,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-09T01:43:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -962,7 +962,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-08T01:25:56+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -991,7 +991,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1019,7 +1019,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1047,7 +1047,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-05T02:26:53+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1073,7 +1073,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1100,7 +1100,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-05T02:26:53+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1126,7 +1126,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1152,7 +1152,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1178,7 +1178,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1205,7 +1205,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-02T01:29:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1231,7 +1231,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-21T03:11:46+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1257,7 +1257,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-29T01:47:14+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1285,7 +1285,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-28T01:19:58+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1312,7 +1312,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-23T00:39:13+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1338,7 +1338,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-20T01:05:04+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1367,7 +1367,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1396,7 +1396,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-04T11:31:46+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1422,7 +1422,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1448,7 +1448,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-05T03:38:17+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1474,7 +1474,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-31T01:35:05+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1500,7 +1500,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1526,7 +1526,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1552,7 +1552,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1578,7 +1578,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1604,7 +1604,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-24T00:40:44+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1632,7 +1632,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1660,7 +1660,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1688,7 +1688,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1714,7 +1714,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1742,7 +1742,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1768,7 +1768,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1794,7 +1794,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1820,7 +1820,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1846,7 +1846,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1872,7 +1872,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1898,7 +1898,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1924,7 +1924,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1950,7 +1950,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -1976,7 +1976,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2002,7 +2002,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2028,7 +2028,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2054,7 +2054,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2080,7 +2080,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2106,7 +2106,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2132,7 +2132,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2158,7 +2158,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2184,7 +2184,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2210,7 +2210,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2236,7 +2236,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2262,7 +2262,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2288,7 +2288,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2314,7 +2314,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2340,7 +2340,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2366,7 +2366,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2392,7 +2392,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2419,7 +2419,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2445,7 +2445,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2471,7 +2471,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2498,7 +2498,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2525,7 +2525,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-26T04:08:35+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2552,7 +2552,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2579,7 +2579,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2606,7 +2606,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2633,7 +2633,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-10T04:05:50+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2660,7 +2660,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2688,7 +2688,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-28T03:53:34+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2714,7 +2714,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2740,7 +2740,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-28T03:53:34+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2766,7 +2766,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2792,7 +2792,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-14T02:25:19+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2822,7 +2822,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2849,7 +2849,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2876,7 +2876,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2903,7 +2903,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2930,7 +2930,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2957,7 +2957,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -2983,7 +2983,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3011,7 +3011,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3037,7 +3037,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3063,7 +3063,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3089,7 +3089,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3116,7 +3116,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3143,7 +3143,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3170,7 +3170,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-07T01:54:47+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3197,7 +3197,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "높음",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3225,7 +3225,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-12-04T11:02:45+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3254,7 +3254,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-12-11T11:33:35+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     },
     {
@@ -3280,7 +3280,7 @@
       "scheduleSource": "GH 일반 공고 게시판",
       "scheduleConfidence": "확인필요",
       "firstCollectedAt": "2026-11-01T02:12:57+00:00",
-      "lastCheckedAt": "2026-12-18T01:29:16+00:00",
+      "lastCheckedAt": "2026-12-18T02:17:46+00:00",
       "isNew": false
     }
   ]
