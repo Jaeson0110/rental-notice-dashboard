@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-25T03:04:30+00:00",
+  "updatedAt": "2026-12-26T02:19:43+00:00",
   "sourceStatus": {
     "LH": {
-      "ok": false,
+      "ok": true,
       "count": 43,
-      "checkedAt": "2026-12-25T03:04:30+00:00",
-      "error": "LH 공식 API 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1?ServiceKey=8dc254c9741e787e7e93ca903d9b8662757c2abd63d472c332e6761ced2e70b9&PG_SZ=1000&PAGE=1&UPP_AIS_TP_CD=06&CNP_CD=11&PAN_NT_ST_DT=2025.12.25&CLSG_DT=2027.12.25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7fa15949d580>, 'Connection to apis.data.go.kr timed out. (connect timeout=45)'))"
+      "rawCount": 43,
+      "checkedAt": "2026-12-26T02:19:43+00:00",
+      "error": null
     },
     "SH": {
       "ok": true,
       "count": 49,
       "rawCount": 49,
-      "checkedAt": "2026-12-25T03:04:30+00:00",
+      "checkedAt": "2026-12-26T02:19:43+00:00",
       "error": null
     },
     "GH": {
-      "ok": true,
+      "ok": false,
       "count": 34,
-      "rawCount": 34,
-      "checkedAt": "2026-12-25T03:04:30+00:00",
-      "error": null
+      "checkedAt": "2026-12-26T02:19:43+00:00",
+      "error": "GH 임대주택 목록 조회 실패: GH 직접 연결 실패: HTTPSConnectionPool(host='apply.gh.or.kr', port=443): Max retries exceeded with url: /sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apply.gh.or.kr', port=443) at 0x7f7e4d8501d0>, 'Connection to apply.gh.or.kr timed out. (connect timeout=35)')) / 보조 경로 실패: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1"
     }
   },
   "notices": [
@@ -46,8 +46,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-25T02:33:08+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
+      "isNew": false
     },
     {
       "id": "LH-0d59e95173acf3",
@@ -73,8 +73,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-25T02:33:08+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
+      "isNew": false
     },
     {
       "id": "SH-648bbd3f4193c5",
@@ -99,7 +99,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-24T02:36:19+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -125,7 +125,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-23T03:18:35+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -151,7 +151,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-22T03:19:25+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -177,7 +177,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-22T03:19:25+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -204,7 +204,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-20T00:55:43+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -232,7 +232,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-16T09:49:58+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -261,7 +261,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-15T16:01:12+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -289,7 +289,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-10T10:22:12+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -315,7 +315,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -343,7 +343,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -370,7 +370,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-04T11:02:45+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -396,7 +396,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -424,7 +424,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -450,7 +450,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-01T10:53:48+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -478,7 +478,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-27T04:13:57+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -505,7 +505,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-27T04:13:57+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -531,8 +531,8 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-25T02:33:08+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
-      "isNew": true
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
+      "isNew": false
     },
     {
       "id": "LH-dd16162105bd87",
@@ -557,7 +557,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -583,7 +583,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -610,7 +610,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -638,7 +638,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -664,7 +664,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-24T06:00:07+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -690,7 +690,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -716,7 +716,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -742,7 +742,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -769,7 +769,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -795,7 +795,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -821,7 +821,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-20T03:12:12+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -848,7 +848,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-19T03:25:07+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -875,7 +875,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T05:03:43+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -902,7 +902,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -929,7 +929,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -957,7 +957,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -983,7 +983,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-17T04:28:10+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1009,7 +1009,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1037,7 +1037,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-12T02:57:44+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1063,7 +1063,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-09T01:43:37+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1092,7 +1092,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-08T01:25:56+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1121,7 +1121,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1149,7 +1149,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1177,7 +1177,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-05T02:26:53+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1203,7 +1203,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1230,7 +1230,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-05T02:26:53+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1256,7 +1256,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1282,7 +1282,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-06T02:24:15+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1308,7 +1308,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-04T02:19:17+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1335,7 +1335,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-02T01:29:57+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1361,7 +1361,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-21T03:11:46+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1387,7 +1387,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-29T01:47:14+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1415,7 +1415,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-28T01:19:58+00:00",
-      "lastCheckedAt": "2026-12-25T02:33:08+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1444,7 +1444,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1473,7 +1473,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-04T11:31:46+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1499,7 +1499,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1525,7 +1525,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-23T02:18:07+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1551,7 +1551,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-31T01:35:05+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1577,7 +1577,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1603,7 +1603,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1629,7 +1629,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1655,7 +1655,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1681,7 +1681,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-10-24T00:40:44+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1709,7 +1709,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1737,7 +1737,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1765,7 +1765,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1791,7 +1791,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1819,7 +1819,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1845,7 +1845,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1871,7 +1871,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1897,7 +1897,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1923,7 +1923,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1949,7 +1949,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -1975,7 +1975,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2001,7 +2001,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2027,7 +2027,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2053,7 +2053,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2079,7 +2079,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2105,7 +2105,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T03:28:29+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2131,7 +2131,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2157,7 +2157,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2183,7 +2183,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2209,7 +2209,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2235,7 +2235,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2261,7 +2261,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-07-19T04:34:38+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2287,7 +2287,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2313,7 +2313,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2339,7 +2339,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2365,7 +2365,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2391,7 +2391,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2417,7 +2417,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2443,7 +2443,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-12-07T04:15:37+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
@@ -2469,7 +2469,7 @@
       "scheduleSource": null,
       "scheduleConfidence": null,
       "firstCollectedAt": "2026-11-25T04:53:16+00:00",
-      "lastCheckedAt": "2026-12-25T03:04:30+00:00",
+      "lastCheckedAt": "2026-12-26T02:19:43+00:00",
       "isNew": false
     },
     {
